@@ -1,4 +1,4 @@
-## Welcome to the UARK MIS wiki!
+## Welcome to the UARK MIS Wiki!
 
 Ideas
 * Google Maps auto-fill address or jQuery dropdown list of city, states, and countries
