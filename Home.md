@@ -15,7 +15,7 @@
 ## jQuery
 ---
 * Calendar date picker (Date of Birth)
-* Phone number formatting
+* Mask plugin for: SSN, phone number, dates, etc.
 * Feedback on incomplete/incorrect fields (e.g. form validation)
 
 ---
