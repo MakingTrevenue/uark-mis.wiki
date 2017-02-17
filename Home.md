@@ -1,6 +1,9 @@
 # UARK MIS Wiki
 
-Ideas
+
+---
+## Ideas
+---
 * Google Maps API for filling out address fields
 * Tooltips "?" for extra information or help on input fields
 * Add universal search feature to navigation bar
@@ -9,17 +12,23 @@ Ideas
 * Make panels collapsible?
 * For application checklist, cross through completed items once checked
 
-jQuery
+---
+## jQuery
+---
 * Calendar date picker (Date of Birth)
 * Phone number formatting
 * Feedback on incomplete/incorrect fields (e.g. form validation)
 
-Applicant Information Page
+---
+## Applicant Information Page
+---
 * All information from application
 * Section for documentation
 * Section for interview transcript and video/audio file
 
-Missing Application Form Items
+---
+## Missing Application Form Items
+---
 * Place of Birth
 * Time spent at permanent address; if less than 6 months (checkbox) --> list former address
 * Are you an Arkansas resident?
