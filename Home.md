@@ -1,4 +1,4 @@
-## Welcome to the UARK MIS Wiki!
+# UARK MIS Wiki
 
 Ideas
 * Google Maps API for filling out address fields
