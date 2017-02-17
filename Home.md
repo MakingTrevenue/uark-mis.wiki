@@ -19,14 +19,14 @@
 * Feedback on incomplete/incorrect fields (e.g. form validation)
 
 ---
-## Applicant Information Page
+## Applicant Page
 ---
 * All information from application
 * Section for documentation
 * Section for interview transcript and video/audio file
 
 ---
-## Missing Application Form Items
+## Application Form
 ---
 * Place of Birth
 * Time spent at permanent address; if less than 6 months (checkbox) --> list former address
@@ -38,10 +38,10 @@
 * Colleges section: Colleges attended, dates attended (from MM/YY to MM/YY), GPA, semester hours earned to date, degrees/major, hours of current enrollment
 
 ---
-## AWS & Server Needs
+## Server Needs
 ---
 * Upload GitHub repository to AWS automatically; upload event should be triggered by each commit (Amazon CodeDeploy)
 * Update PHP to 7.0 or 7.1
 * Consider using Amazon Relational Database Service (RDS) later on
-* Consider Amazon S3 for image and document storage
+* Consider Amazon S3 for image and document storage or look into EBS
 * Fix HTTPS redirect issue so connection will require SSL
