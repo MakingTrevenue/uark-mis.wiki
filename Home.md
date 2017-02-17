@@ -1,5 +1,5 @@
 [Home](https://github.com/MakingTrevenue/uark-mis/wiki/)  
-[Development Resources](https://github.com/MakingTre****venue/uark-mis/wiki/Development-Resources)  
+[Development Resources](https://github.com/MakingTrevenue/uark-mis/wiki/Development-Resources)  
 [Markdown Cheat Sheet for Wiki](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ---
