@@ -1,6 +1,5 @@
 # UARK MIS Wiki
 
-
 ---
 ## Ideas
 ---
@@ -37,3 +36,12 @@
 * If Resident Alien (immigrant) --> Country of citizenship & submit copy of Resident Alien card
 * If Non-Resident Alien --> Visa type & country of citizenship
 * Colleges section: Colleges attended, dates attended (from MM/YY to MM/YY), GPA, semester hours earned to date, degrees/major, hours of current enrollment
+
+---
+## AWS & Server Needs
+---
+* Upload GitHub repository to AWS automatically; upload event should be triggered by each commit (Amazon CodeDeploy)
+* Update PHP to 7.0 or 7.1
+* Consider using Amazon Relational Database Service (RDS) later on
+* Consider Amazon S3 for image and document storage
+* Fix HTTPS redirect issue so connection will require SSL
