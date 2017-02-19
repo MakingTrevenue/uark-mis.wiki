@@ -5,7 +5,7 @@
 ---
 ## Ideas
 ---
-* Google Maps API for filling out address fields
+* [Google Maps API](https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform) for filling out address fields
 * Tooltips "?" for extra information or help on input fields
 * Add universal search feature to navigation bar
 * Autocomplete/autofill for certain fields
