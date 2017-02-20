@@ -23,6 +23,7 @@
 ---
 ## Applicant Page
 ---
+* Create separate view for program director and for committee members?
 * All information from application
 * Section for documentation
 * Section for interview transcript and video/audio file
