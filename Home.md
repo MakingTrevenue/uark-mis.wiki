@@ -3,6 +3,13 @@
 [Markdown Cheat Sheet Wiki](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ---
+## To-Do List
+---
+* Applicant View: view documents, add interview section, create standard interview guide, enable comments from users
+* Applicant status: accepted, rejected, waitlist
+* Search: add search bar and page of all applicants
+* Advising: create an advising summary 
+---
 ## Ideas
 ---
 * [Google Maps API](https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform) for filling out address fields
